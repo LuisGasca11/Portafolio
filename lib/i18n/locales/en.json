@@ -94,7 +94,7 @@
       "apps": {
         "name": "Mobile apps on Google Play",
         "description": "Cross-platform (iOS and Android) mobile apps built with Expo and React Native, published on Google Play: Black Net, FyttsaNet and BlackLink.",
-        "summary": "Cross-platform (iOS/Android) mobile apps built with Expo and React Native, published on Google Play: Black Net, FyttsaNet and BlackLink."
+        "summary": "Cross-platform (iOS/Android) mobile apps built with Expo and React Native, published on Google Play and the App Store."
       },
       "invoicing": {
         "name": "Invoicing + Quoting for Microsip",
@@ -117,7 +117,7 @@
     "heading": "Experience",
     "role": "Full Stack Developer",
     "summary": "Development of multi-company web and mobile systems: LMS, PMS, invoicing and quoting tools integrated with the Microsip ERP, mobile apps with Expo, and a corporate website.",
-    "cvSummary": "Development of multi-company web and mobile systems: BLACK SHEEP NET, LMS and PMS (in collaboration with Black Sheep Labs teammates), invoicing and quoting tools integrated with the Microsip ERP, Expo mobile apps published on Google Play (Black Net, FyttsaNet and BlackLink), and a corporate website.",
+    "cvSummary": "Development of multi-company web and mobile systems: BLACK SHEEP NET, LMS and PMS (in collaboration with Black Sheep Labs teammates), invoicing and quoting tools integrated with the Microsip ERP, Expo mobile apps published on Google Play and the App Store, and a corporate website.",
     "highlights": {
       "blackNet": "BLACK SHEEP NET in production: Next.js, a PHP API on top of Firebird and Microsip, and a route planner with OSRM.",
       "lmsPms": "Multi-company LMS and PMS (skool.com.mx and stick.mx), together with Black Sheep Labs teammates.",

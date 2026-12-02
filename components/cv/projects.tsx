@@ -33,7 +33,7 @@ function onPointerLeave(event: PointerEvent<HTMLElement>) {
 
 function ProjectCard({ project, index }: { project: Project; index: number }) {
   const t = useT();
-  const hasLinks = project.links !== undefined || project.apps !== undefined;
+  const hasLinks = project.links !== undefined;
   return (
     <article
       className="tilt-card project-card sheet-card relative flex w-full flex-col overflow-hidden rounded-3xl border border-line bg-white/[0.035] p-6 lg:p-8"
@@ -74,21 +74,6 @@ function ProjectCard({ project, index }: { project: Project; index: number }) {
                     className="font-semibold text-accent underline decoration-white/20 underline-offset-4 hover:decoration-accent"
                   >
                     {link.label}
-                  </ExternalLink>
-                </li>
-              ))}
-            </ul>
-          ) : null}
-          {project.apps !== undefined ? (
-            <ul className="mt-4 grid gap-1 text-sm" aria-label={t("projects.appsOf", { name: project.name })}>
-              {project.apps.map((app) => (
-                <li key={app.label}>
-                  <span className="text-white/60">{t("projects.googlePlay")}: </span>
-                  <ExternalLink
-                    href={app.href}
-                    className="font-semibold text-accent underline decoration-white/20 underline-offset-4 hover:decoration-accent"
-                  >
-                    {app.label}
                   </ExternalLink>
                 </li>
               ))}

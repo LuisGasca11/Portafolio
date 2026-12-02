@@ -94,7 +94,7 @@
       "apps": {
         "name": "Apps móviles en Google Play",
         "description": "Aplicaciones móviles multiplataforma (iOS y Android) con Expo y React Native, publicadas en Google Play: Black Net, FyttsaNet y BlackLink.",
-        "summary": "Aplicaciones móviles multiplataforma (iOS/Android) con Expo y React Native, publicadas en Google Play: Black Net, FyttsaNet y BlackLink."
+        "summary": "Aplicaciones móviles multiplataforma (iOS/Android) con Expo y React Native, publicadas en Google Play y App Store."
       },
       "invoicing": {
         "name": "Facturador + Cotizador Microsip",
@@ -117,7 +117,7 @@
     "heading": "Experiencia",
     "role": "Desarrollador full stack",
     "summary": "Desarrollo de sistemas web y móviles multiempresa: LMS, PMS, facturador y cotizador integrados con ERP Microsip, aplicaciones móviles con Expo y sitio web institucional.",
-    "cvSummary": "Desarrollo de sistemas web y móviles multiempresa: BLACK SHEEP NET, LMS y PMS (en colaboración con compañeros de Black Sheep Labs), facturador y cotizador integrados con ERP Microsip, apps móviles con Expo publicadas en Google Play (Black Net, FyttsaNet y BlackLink) y sitio web institucional.",
+    "cvSummary": "Desarrollo de sistemas web y móviles multiempresa: BLACK SHEEP NET, LMS y PMS (en colaboración con compañeros de Black Sheep Labs), facturador y cotizador integrados con ERP Microsip, apps móviles con Expo publicadas en Google Play y App Store, y sitio web institucional.",
     "highlights": {
       "blackNet": "BLACK SHEEP NET en producción: Next.js, API en PHP sobre Firebird y Microsip, planeador de rutas con OSRM.",
       "lmsPms": "LMS y PMS multiempresa (skool.com.mx y stick.mx), en equipo con compañeros de Black Sheep Labs.",
